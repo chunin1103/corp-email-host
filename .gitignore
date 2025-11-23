@@ -1,0 +1,62 @@
+# Environment variables
+.env
+
+# SSL certificates
+certbot/
+certs/
+
+# Data volumes
+backups/
+*.tar.gz
+
+# Logs
+logs/
+*.log
+api/logs/
+
+# Node modules
+node_modules/
+api/node_modules/
+package-lock.json
+api/package-lock.json
+
+# Database data
+postgres-data/
+
+# Docker volumes
+mail-data/
+mail-mail/
+mail-queue/
+mail-filter/
+mail-webmail/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Sensitive data
+*.key
+*.pem
+*.crt
+!*.example
+
+# Override configurations (may contain sensitive data)
+overrides/nginx/*.conf
+overrides/postfix/*.cf
+overrides/dovecot/*.conf
+overrides/rspamd/*.conf
+
+# Keep example files
+!overrides/**/.gitkeep
